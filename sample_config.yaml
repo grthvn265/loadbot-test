@@ -1,0 +1,8 @@
+target: http://httpbin.org/get
+instances: 10
+concurrency: 5
+timeout: 15
+method: GET
+rate: 2
+log: sample_test.csv
+confirm: true
