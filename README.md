@@ -1,6 +1,6 @@
 # Loadbot
 
-DISCLAIMER! DO NOT USE FOR ILLEGAL ACTIVITIES!
+A python-based load test script designed only for personal projects and server testing.
 
 ## Installation
 
