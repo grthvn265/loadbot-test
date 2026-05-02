@@ -1,6 +1,6 @@
-# LoadBot — Advanced Load Testing Tool
+# Loadbot
 
-Professional load testing for authorized testing of personal projects. Includes detailed analytics, response time percentiles, rate limiting, ramp-up patterns, and configuration file support.
+DISCLAIMER! DO NOT USE FOR ILLEGAL ACTIVITIES!
 
 ## Installation
 
